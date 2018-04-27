@@ -10,7 +10,7 @@ En lista som beskriver vilka sidtyper (minst 3) som finns på siten. T.ex starts
 Följande krävs:
 
 Skisser för samtliga sidtyper
-De olika sidtyperna uppvisar olika layouter.
+De olika sidtyperna uppvisar olika layouter
 Skisserna visar gridsystem (och eventuella "komponenter" som finns inne i gridsystemet (exempelvis en header som täcker flera columns, men i sig består av en logo och en menyknapp)).
 Skisser visar både mobil- och desktoputseende för åtminstone en av sidtyperna.
 Mobil och desktopskisserna uppvisar större layoutskillnader (t.ex olika grid- och navigationssystem)
