@@ -1,4 +1,4 @@
-# 2018-01-19 
+# 2018-04-27 
 
 ## Vad har jag gjort idag? 
 Jag har påbörjat min skiss till webbsidan och utifrån några olika exempel kommit fram till det snyggaste konceptet. 
