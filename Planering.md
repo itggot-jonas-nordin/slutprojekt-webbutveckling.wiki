@@ -19,7 +19,8 @@ Följande krävs:
 Följande krävs:
 
 * En beskrivning av hur man kommer använda domskript på sidan.
-* Ett "lite mer avancerat" domskript innebär t.ex en toggle-funktion, och att man i övergångarna använder CSS-transitions.
+
+Ett "lite mer avancerat" domskript innebär t.ex en toggle-funktion, och att man i övergångarna använder CSS-transitions.
 
 ## 4. Bildbehandling
 Följande krävs:
