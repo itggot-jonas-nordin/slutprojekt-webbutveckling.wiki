@@ -1,3 +1,15 @@
+# 2018-05-18
+
+## Vad har jag gjort idag?
+Idag har jag gjort en header och meny till sidan, implementerad för både mobil och för dator.
+
+## Vad har du lärt dig/vad var svårt?
+Vad jag har lärt mig idag är hur man gör det omöjligt att scrolla i x-led på hemsidan. Både på mobil och dator, det var lite annorlunda att lösa detta problem till datorn.
+
+## Vad ska du göra nästa gång?
+Nästa gång ska jag göra en footer och sedan börja med själva innehållet i sidan. 
+
+
 # 2018-04-27 
 
 ## Vad har jag gjort idag? 
