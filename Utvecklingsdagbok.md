@@ -1,3 +1,16 @@
+# 2018-05-25
+
+## Vad har jag gjort idag?
+Idag har jag gjort en footer i min layout. Jag har även skapat en ny sida för login och skapa konto. 
+
+## Vad har du lärt dig/vad var svårt?
+Vad som var svårt idag var att få till footern på ett snyggt sätt så att den ser olik ut på mobil och desktop.
+
+## Vad ska jag göra nästa gång?
+Jag ska göra en sprite sheet som ska bli en slideshow. Jag ska även photoshoppa en bild lite mer ingående till "om oss" sidan. 
+
+
+
 # 2018-05-18
 
 ## Vad har jag gjort idag?
