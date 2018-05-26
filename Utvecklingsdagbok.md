@@ -6,6 +6,8 @@ Idag har jag skapat den sista undersidan till hemsidan, photoshoppat en bild och
 ## Vad har du lärt dig/vad var svårt?
 Vad som idag har varit krångligast har varit att få till bilden så snygg som möjligt, jag har lärt mig att photoshop kräver mer tid än man tror, framförallt om man inte är proffs. Jag har också lärt mig att skala bilder och ändra upplösning på dem för att på så sätt effektivisera nedladdningen av sidor på hemsidan, t.ex lägre upplösning och man besöker sidan från mobilen. 
 
+Glömde nämna att jag även lärt mig göra slideshows i css, tänkte först använda mig av en javascriptfunktion men blev smidigare med css.
+
 ## Vad ska jag göra nästa gång?
 Jag ska inte göra mer på denna sidan, det enda som återstår nu är att lämna in den. 
 
