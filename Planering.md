@@ -1,28 +1,23 @@
 # Planering
 
 ## 1. Idebeskrivning
-Följande krävs:
 
-En översiktlig beskrivning (2-3 meningar) som beskriver webbplatsen.
-En lista som beskriver vilka sidtyper (minst 3) som finns på siten. T.ex startsida, nyhetsflöde och bildgalleri
+Jag har tänkt göra en sida för fotbollslaget IFK Göteborg, en informationssida med lite olika funktioner som hjälper dig hitta information om diverse saker om IFK, t.ex nästa match och liknande.
+
+Sidtyper:
+* Startsida
+* Inloggningssida
+* Faktasida
 
 ## 2. Skisser
-Följande krävs:
 
-* Skisser för samtliga sidtyper
-* De olika sidtyperna uppvisar olika layouter
-* Skisserna visar gridsystem (och eventuella "komponenter" som finns inne i gridsystemet (exempelvis en header som täcker flera columns, men i sig består av en logo och en menyknapp)).
-* Skisser visar både mobil- och desktoputseende för åtminstone en av sidtyperna.
-* Mobil och desktopskisserna uppvisar större layoutskillnader (t.ex olika grid- och navigationssystem)
+Länk till skisser följer nedan:
+https://github.com/itggot-jonas-nordin/slutprojekt-webbutveckling/blob/master/Webbsida/misc/IMG_2100.jpg
 
 ## 3. Domskript
-Följande krävs:
 
-* En beskrivning av hur man kommer använda domskript på sidan.
-
-Ett "lite mer avancerat" domskript innebär t.ex en toggle-funktion, och att man i övergångarna använder CSS-transitions.
+DOM skripten på sidan kommer bestå av två funktioner i javascript, en som togglar en class till menyn som gör att den kommer in från höger. Den andra kommer vara en funktion som länkar till andra sidor genom att öppna en ny tab i webbläsaren. 
 
 ## 4. Bildbehandling
-Följande krävs:
 
-* En beskrivning av hur man på sidan kommer redigera fotografiska bilder för att uppnå önskad betygsnivå.
+För att uppnå önskad betygsnivå på bildhantering kommer jag använda ett så kallat "tifo" från IFK supportrar vilket jag tonar ner som bakgrund, över den kommer jag från en annan bild klippa ut A-lags truppen i IFK och klistra in på nedre delen av bakgrunden. Efter det ska en logga av IFK sitta i mitten på ovan delen med text på vardera sida om den där det står "Vi är (logga som visar IFK) GBG".
