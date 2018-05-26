@@ -11,7 +11,7 @@ Sidtyper:
 
 ## 2. Skisser
 
-Länk till skisser följer nedan:
+Länk till skisser följer:
 https://github.com/itggot-jonas-nordin/slutprojekt-webbutveckling/blob/master/Webbsida/misc/IMG_2100.jpg
 
 ## 3. Domskript
