@@ -1,7 +1,7 @@
 # 2018-05-26
 
 ## Vad har jag gjort idag?
-Idag har jag skapat den undersista sidan till hemsidan, photoshoppat en bild och "städat" lite bland koden. 
+Idag har jag skapat den sista undersidan till hemsidan, photoshoppat en bild och "städat" lite bland koden. 
 
 ## Vad har du lärt dig/vad var svårt?
 Vad som idag har varit krångligast har varit att få till bilden så snygg som möjligt, jag har lärt mig att photoshop kräver mer tid än man tror, framförallt om man inte är proffs. Jag har också lärt mig att skala bilder och ändra upplösning på dem för att på så sätt effektivisera nedladdningen av sidor på hemsidan, t.ex lägre upplösning och man besöker sidan från mobilen. 
