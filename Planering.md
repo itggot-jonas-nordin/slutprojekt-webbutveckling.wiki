@@ -16,7 +16,7 @@ https://github.com/itggot-jonas-nordin/slutprojekt-webbutveckling/blob/master/We
 
 ## 3. Domskript
 
-DOM skripten på sidan kommer bestå av två funktioner i javascript, en som togglar en class till menyn som gör att den kommer in från höger. Den andra kommer vara en funktion som länkar till andra sidor genom att öppna en ny tab i webbläsaren. 
+DOM skripten på sidan kommer bestå av två funktioner i javascript, en som togglar en class till menyn som gör att den kommer in från höger och åker ut efter användning. Den andra kommer vara en funktion som länkar till andra sidor genom att öppna en ny tab i webbläsaren. 
 
 ## 4. Bildbehandling
 
