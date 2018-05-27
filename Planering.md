@@ -21,3 +21,5 @@ DOM skripten på sidan kommer bestå av två funktioner i javascript, en som tog
 ## 4. Bildbehandling
 
 För att uppnå önskad betygsnivå på bildhantering kommer jag använda ett så kallat "tifo" från IFK supportrar vilket jag tonar ner som bakgrund, över den kommer jag från en annan bild klippa ut A-lags truppen i IFK och klistra in på nedre delen av bakgrunden. Efter det ska en logga av IFK sitta i mitten på ovan delen med text på vardera sida om den där det står "Vi är (logga som visar IFK) GBG" i blå stor text som matchar både färg och typsnitt i loggan.
+
+Jag använder också photoshop till att ändra upplösningen på bilder så att sidan kan anpassas så bra som möjligt beroende på vilken typ av enhet som besöker den.
